@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>🧮 Calculator</h1>
+            <p>Simple & Elegant Calculation Tool</p>
+        </header>
+
+        <main>
+            <div class="calculator-wrapper">
+                <div class="display-section">
+                    <input type="text" id="display" readonly placeholder="0">
+                </div>
+
+                <div class="control-buttons">
+                    <button onclick="cleardisplay()" id="clear" title="Clear display">C</button>
+                    <button onclick="deleteLast()" id="backspace" title="Delete last digit">⌫</button>
+                    <button onclick="toggleSign()" id="toggle" title="Toggle sign">+/-</button>
+                </div>
+
+                <div id="keys">
+                    <!-- Row 1 -->
+                    <button class="number" onclick="appendtodisplay('7')">7</button>
+                    <button class="number" onclick="appendtodisplay('8')">8</button>
+                    <button class="number" onclick="appendtodisplay('9')">9</button>
+                    <button class="operator" onclick="appendtodisplay('/')">÷</button>
+
+                    <!-- Row 2 -->
+                    <button class="number" onclick="appendtodisplay('4')">4</button>
+                    <button class="number" onclick="appendtodisplay('5')">5</button>
+                    <button class="number" onclick="appendtodisplay('6')">6</button>
+                    <button class="operator" onclick="appendtodisplay('*')">×</button>
+
+                    <!-- Row 3 -->
+                    <button class="number" onclick="appendtodisplay('1')">1</button>
+                    <button class="number" onclick="appendtodisplay('2')">2</button>
+                    <button class="number" onclick="appendtodisplay('3')">3</button>
+                    <button class="operator" onclick="appendtodisplay('-')">−</button>
+
+                    <!-- Row 4 -->
+                    <button class="number zero" onclick="appendtodisplay('0')">0</button>
+                    <button class="number" onclick="appendtodisplay('.')">.</button>
+                    <button class="operator equals" onclick="calculate()">=</button>
+                    <button class="operator" onclick="appendtodisplay('+')">+</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Modern Calculator | Built for simple calculations</p>
+        </footer>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
